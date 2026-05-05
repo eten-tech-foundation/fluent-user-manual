@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkfluent_docs=self.webpackChunkfluent_docs||[]).push([["3220"],{1912(e){e.exports=JSON.parse('{"blogBasePath":"/fluent-user-manual/blog","blogTitle":"Blog","authorsListPath":"/fluent-user-manual/blog/authors"}')}}]);
