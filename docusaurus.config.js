@@ -10,7 +10,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'fluent-docs',
+  title: 'Fluent User Manual',
   tagline: 'Documentation for Fluent',
   favicon: 'img/favicon.ico',
 
@@ -57,6 +57,7 @@ const config = {
             },
         },
       
+        blog: false,
         theme: {
           customCss: './src/css/custom.css',
         },
@@ -73,9 +74,9 @@ const config = {
       //   respectPrefersColorScheme: true,
       // },
       navbar: {
-        title: 'fluent',
+        title: 'Fluent',
         logo: {
-          alt: 'My Site Logo',
+          alt: 'Fluent logo',
           src: 'img/logo.png',
         },
          hideOnScroll: false,
@@ -88,8 +89,8 @@ const config = {
         },     
          
           {
-            href: 'https://github.com/facebook/docusaurus',
-            label: 'GitHub',
+            href: 'https://app.fluent.bible/',
+            label: 'Open Fluent',
             position: 'right',
           },
         ],
